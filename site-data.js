@@ -10,7 +10,11 @@ window.SITE_DATA = {
   "settings": {
     "shopName": "KILKARI NEST ",
     "whatsapp": "919328777341",
-    "returnDays": "7"
+    "returnDays": "7",
+    "phone": "9328777341",
+    "email": "valacreation5936@gmail,com",
+    "address": "12, Ravipark Society, Near Sitanagar, Puna to bombay market road, surat.",
+    "hours": "Monday to Saturday 09: to 16:00"
   },
   "content": {
     "trust": [
