@@ -90,7 +90,7 @@ window.SITE_DATA = {
   "products": [
     {
       "id": 1797182482941,
-      "name": "Somthing",
+      "name": "Something",
       "price": "5936",
       "spec": "Why",
       "badge": "brand",
